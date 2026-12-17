@@ -3,8 +3,8 @@ import json
 import os
 from wsgiref.simple_server import make_server
 
-VERSION = "1.0"
-MESSAGE = "Первая версия приложения"
+VERSION = "2.0"
+MESSAGE = "Приложение обновлено: второй релиз на Render."
 
 def application(environ, start_response):
     path = environ.get("PATH_INFO", "/")
